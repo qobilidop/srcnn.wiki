@@ -1,1 +1,1 @@
-Welcome to the srcnn wiki!
+- [[Paper Notes]]
