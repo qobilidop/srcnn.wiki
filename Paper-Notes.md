@@ -1,6 +1,7 @@
 ## 2016
 - Is the deconvolution layer the same as a convolutional layer? [[arXiv](https://arxiv.org/abs/1609.07009)]
 - Real-Time Single Image and Video Super-Resolution Using an Efficient Sub-Pixel Convolutional Neural Network [[arXiv](https://arxiv.org/abs/1609.05158)]
+- Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network [[arXiv](https://arxiv.org/abs/1609.04802)]
 - Accelerating the Super-Resolution Convolutional Neural Network [[arXiv](https://arxiv.org/abs/1608.00367)]
 - End-to-End Image Super-Resolution via Deep and Shallow Convolutional Networks [[arXiv](https://arxiv.org/abs/1607.07680)]
 
