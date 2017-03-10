@@ -2,6 +2,8 @@
 - Texture Enhancement via High-Resolution Style Transfer for Single-Image Super-Resolution [[arXiv](https://arxiv.org/abs/1612.00085)]
 - Amortised MAP Inference for Image Super-resolution [[arXiv](https://arxiv.org/abs/1610.04490)]
 - Is the deconvolution layer the same as a convolutional layer? [[arXiv](https://arxiv.org/abs/1609.07009)]
+  - It is!
+  - "For a fixed computational budget and complexity, a network with convolutions exclusively in LR space has more representation power at the same speed than a network that first upsamples the input in HR space."
 - Real-Time Single Image and Video Super-Resolution Using an Efficient Sub-Pixel Convolutional Neural Network [[arXiv](https://arxiv.org/abs/1609.05158)]
 - Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network [[arXiv](https://arxiv.org/abs/1609.04802)]
 - Accelerating the Super-Resolution Convolutional Neural Network [[arXiv](https://arxiv.org/abs/1608.00367)]
