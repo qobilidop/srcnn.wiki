@@ -4,7 +4,10 @@
 - Accelerating the Super-Resolution Convolutional Neural Network [[arXiv](https://arxiv.org/abs/1608.00367)]
 
 ## 2015
-- Image Super-Resolution Using Deep Convolutional Networks [[arXiv](https://arxiv.org/abs/1501.00092)]
+- Image Super-Resolution Using Deep Convolutional Networks [[arXiv](https://arxiv.org/abs/1501.00092)] [[website](http://mmlab.ie.cuhk.edu.hk/projects/SRCNN.html)]
+
+## 2014
+- Learning a Deep Convolutional Network for Image Super-Resolution [[pdf](http://personal.ie.cuhk.edu.hk/~ccloy/files/eccv_2014_deepresolution.pdf)] [[website](http://mmlab.ie.cuhk.edu.hk/projects/SRCNN.html)]
 
 ## 2013
 - A machine learning approach for non-blind image deconvolution [[pdf](http://webdav.is.mpg.de/pixel/files/neural_deconvolution/paper.pdf)] [[website](http://webdav.is.mpg.de/pixel/neural_deconvolution/)]
