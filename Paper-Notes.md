@@ -1,0 +1,16 @@
+## 2016
+- Is the deconvolution layer the same as a convolutional layer? [[arXiv](https://arxiv.org/abs/1609.07009)]
+- Real-Time Single Image and Video Super-Resolution Using an Efficient Sub-Pixel Convolutional Neural Network [[arXiv](https://arxiv.org/abs/1609.05158)]
+- Accelerating the Super-Resolution Convolutional Neural Network [[arXiv](https://arxiv.org/abs/1608.00367)]
+
+## 2015
+- Image Super-Resolution Using Deep Convolutional Networks [[arXiv](https://arxiv.org/abs/1501.00092)]
+
+## 2013
+- A machine learning approach for non-blind image deconvolution [[pdf](http://webdav.is.mpg.de/pixel/files/neural_deconvolution/paper.pdf)] [[website](http://webdav.is.mpg.de/pixel/neural_deconvolution/)]
+
+## 2010
+- Deconvolutional Networks [[pdf](http://www.matthewzeiler.com/pubs/cvpr2010/cvpr2010.pdf)]
+
+## 2002
+- Blind image deconvolution [[ieee](http://ieeexplore.ieee.org/document/489268/)]
