@@ -6,6 +6,7 @@
 - Photo-Realistic Single Image Super-Resolution Using a Generative Adversarial Network [[arXiv](https://arxiv.org/abs/1609.04802)]
 - Accelerating the Super-Resolution Convolutional Neural Network [[arXiv](https://arxiv.org/abs/1608.00367)]
 - End-to-End Image Super-Resolution via Deep and Shallow Convolutional Networks [[arXiv](https://arxiv.org/abs/1607.07680)]
+- Perceptual Losses for Real-Time Style Transfer and Super-Resolution [[arXiv](https://arxiv.org/abs/1603.08155)]
 
 ## 2015
 - Image Super-Resolution Using Deep Convolutional Networks [[arXiv](https://arxiv.org/abs/1501.00092)] [[website](http://mmlab.ie.cuhk.edu.hk/projects/SRCNN.html)]
