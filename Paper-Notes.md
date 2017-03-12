@@ -1,5 +1,5 @@
 ## 2016
-- EnhanceNet: Single Image Super-Resolution through Automated Texture Synthesis [[arXiv](https://arxiv.org/pdf/1612.07919.pdf)]
+- EnhanceNet: Single Image Super-Resolution through Automated Texture Synthesis [[arXiv](https://arxiv.org/abs/1612.07919)]
 - Texture Enhancement via High-Resolution Style Transfer for Single-Image Super-Resolution [[arXiv](https://arxiv.org/abs/1612.00085)]
 - Amortised MAP Inference for Image Super-resolution [[arXiv](https://arxiv.org/abs/1610.04490)]
 - Is the deconvolution layer the same as a convolutional layer? [[arXiv](https://arxiv.org/abs/1609.07009)]
