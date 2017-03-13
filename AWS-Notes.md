@@ -1,1 +1,0 @@
-https://awsed.ucsd.edu
