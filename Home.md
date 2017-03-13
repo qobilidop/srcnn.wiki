@@ -1,1 +1,1 @@
-Welcome to our course project wiki. Please choose your topic from Pages on the right.
+We don't have a Wiki. See [docs](https://github.com/qobilidop/srcnn/tree/master/docs) instead.
