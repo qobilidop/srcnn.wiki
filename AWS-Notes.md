@@ -12,7 +12,7 @@ If conda environment was previously installed, simply do
 source activate srcnn
 ```
 
-Check any updates of the repository
+Check updates of the repository
 ```bash
 cd srcnn
 git pull
@@ -23,5 +23,7 @@ Finally, run the experiment
 cd experiments/experiment-to-run
 python run.py
 ```
+
+There is an [example experiment](https://github.com/qobilidop/srcnn/blob/master/experiments/example/run.py) which you can reference to design your experiments.
 
 That's it!
