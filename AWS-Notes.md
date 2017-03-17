@@ -2,7 +2,7 @@
 
 Suppose you are on a p2.xlarge instance.
 
-If this is your first time on this instance, do
+If it is your first time on this instance, do
 ```bash
 eval "$(curl -fsSL https://raw.githubusercontent.com/qobilidop/srcnn/master/install/create-gpu-env.sh)"
 ```
