@@ -14,7 +14,7 @@ source activate srcnn
 
 Check updates of the repository
 ```bash
-cd srcnn
+cd ~/srcnn
 git pull
 ```
 
