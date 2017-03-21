@@ -24,6 +24,6 @@ cd experiments
 python run.py experiment.json
 ```
 
-There is an [example experiment](https://github.com/qobilidop/srcnn/blob/master/experiments/example/run.py) which you can reference to design your experiments.
+There is an [example experiment parameter file](https://github.com/qobilidop/srcnn/blob/master/experiments/srcnn-example.json) which you can reference to write your own.
 
 That's it!
