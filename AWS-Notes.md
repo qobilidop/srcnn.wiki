@@ -20,8 +20,8 @@ git pull
 
 Finally, run the experiment
 ```bash
-cd experiments/experiment-to-run
-python run.py
+cd experiments
+python run.py experiment.json
 ```
 
 There is an [example experiment](https://github.com/qobilidop/srcnn/blob/master/experiments/example/run.py) which you can reference to design your experiments.
